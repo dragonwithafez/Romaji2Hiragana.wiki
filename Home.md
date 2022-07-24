@@ -1,0 +1,1 @@
+Welcome to the Romaji2Hiragana wiki! Here you'll find documentation for both Romaji2Hiragana and the sister project [Romaji2Katakana](https://github.com/dragonwithafez/Romaji2Katakana), as I may in the future merge them to a single project for simplicity.
