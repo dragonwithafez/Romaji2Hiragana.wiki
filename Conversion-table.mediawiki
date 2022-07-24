@@ -41,7 +41,7 @@ The following basic kana are supported in current versions of the plugin:
 |りゅ リュ ''ryu''
 |りょ リョ ''ryo''
 |-
-|わ ワ ''wa''||ゐ ヰ ''i''||'' ''||ゑ ヱ ''e''||を ヲ ''o''
+|わ ワ ''wa''||ゐ ヰ ''wi''||'' ''||ゑ ヱ ''we''||を ヲ ''wo''
 |- 
 |ん ン ''n'' || ー ''-'' † 
 |-
