@@ -72,7 +72,7 @@ The following basic kana are supported in current versions of the plugin:
 |}
 † This must be entered by the key combination Ctrl+- (Cmd+- on Mac). This will insert the hyphen character as a literal lyric, rather than a dash between lyrics.
 ==Extended Kana==
-The following extended kana are supported as of version 2.0:
+The following extended kana are supported as of version 2.0 of Romaji2Katakana:
 {|
 |'' ''||イィ ''yi''||'' ''||イェ ''ye''||'' ''
 |-
