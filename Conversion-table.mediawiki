@@ -103,5 +103,5 @@ The following extended kana are supported as of version 2.0 of Romaji2Katakana:
 ==Punctuation==
 The following punctuation are supported in current versions of the plugin:
 {|
-|。 ''.''||、 '',''||？ ''?'' ||！ ''!'' 
+|。 ''.''||、 '',''||？ ''?'' ||！ ''!'' ||「 ''&#91;'' ||」 ''&#93;''||『 ''&#91;&#91;'' ||』''&#93;&#93;''
 |}
